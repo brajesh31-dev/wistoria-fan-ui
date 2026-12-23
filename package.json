@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/wistoria-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional green glass academic folio components inspired by Wistoria: Wand and Sword, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "study-rotation",
+    "elective-planner",
+    "reference-shelf",
+    "schedule-conflicts",
+    "prism-notes",
+    "assignment-queue",
+    "stationery-stock",
+    "prism-palette",
+    "polygon-folio",
+    "glass-mosaic",
+    "angle-study",
+    "star-pattern",
+    "paper-folds",
+    "satchel-check",
+    "campus-index",
+    "bell-schedule",
+    "club-notices",
+    "study-progress",
+    "friend-note",
+    "number-grid",
+    "glass-card-pairs",
+    "path-challenge",
+    "pattern-complete",
+    "symbol-sort",
+    "folio-sequence"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "academic-folio",
+    "academy-tools",
+    "decorative-puzzles",
+    "accessibility"
+  ]
+}
