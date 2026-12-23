@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-bell-schedule",
+  "version": "0.1.0",
+  "description": "Calculate fictional class end times from a start time, lesson length and break duration; display four consecutive sessions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bell-schedule.css",
+    "bell-schedule.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "bell-schedule"
+  }
+}
