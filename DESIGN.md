@@ -1,0 +1,3 @@
+# Wistoria: Wand and Sword visual language
+
+Deep collegiate blue ink, green glass, cream marble and warm paper create an academic folio with etched geometric motifs. Every chapter has original fan-inspired artwork and a live model; the first rotates fixed illustrated student profiles through study stations and tracks a student-by-subject completion matrix with reversible updates. Peaceful fictional academic models only; no real student data, profiling or external actions. Reversible actions, keyboard-operable controls, safe text rendering, no external requests and responsive layouts support 930, 390 and 320 px widths. Local exports are user-triggered.
