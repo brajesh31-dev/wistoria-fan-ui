@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-prism-notes",
+  "version": "0.1.0",
+  "description": "Create fictional geometry study notes with a category, keep all entries in local session and download them as text.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "prism-notes.css",
+    "prism-notes.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "prism-notes"
+  }
+}
