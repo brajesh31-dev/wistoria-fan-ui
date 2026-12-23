@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-stationery-stock",
+  "version": "0.1.0",
+  "description": "Compare fictional stock counts with target quantities and calculate the total shortage.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "stationery-stock.css",
+    "stationery-stock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "stationery-stock"
+  }
+}
