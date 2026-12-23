@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-pattern-complete",
+  "version": "0.1.0",
+  "description": "Identify the missing decorative shape in repeating sequences and check the answer.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pattern-complete.css",
+    "pattern-complete.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "pattern-complete"
+  }
+}
