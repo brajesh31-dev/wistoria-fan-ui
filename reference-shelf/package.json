@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-reference-shelf",
+  "version": "0.1.0",
+  "description": "Sort fictional reference books by height or title, reverse the order and view the illustrated shelf.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "reference-shelf.css",
+    "reference-shelf.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "reference-shelf"
+  }
+}
