@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-assignment-queue",
+  "version": "0.1.0",
+  "description": "Prioritize fictional assignment slips by due day and process the earliest one; undo a processed entry.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "assignment-queue.css",
+    "assignment-queue.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "assignment-queue"
+  }
+}
