@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-path-challenge",
+  "version": "0.1.0",
+  "description": "Guide a marker through a peaceful fictional academy path puzzle, count valid steps and reset.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "path-challenge.css",
+    "path-challenge.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "path-challenge"
+  }
+}
