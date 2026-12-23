@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-schedule-conflicts",
+  "version": "0.1.0",
+  "description": "Compare two fictional class time ranges and calculate their overlap on an actual timeline.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "schedule-conflicts.css",
+    "schedule-conflicts.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "schedule-conflicts"
+  }
+}
