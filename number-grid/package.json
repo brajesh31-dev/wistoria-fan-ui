@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-number-grid",
+  "version": "0.1.0",
+  "description": "Slide neighboring numbered tiles into the empty position to solve a simple deterministic puzzle and count moves.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "number-grid.css",
+    "number-grid.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "number-grid"
+  }
+}
