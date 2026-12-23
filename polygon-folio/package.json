@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-polygon-folio",
+  "version": "0.1.0",
+  "description": "Draw a decorative regular polygon with adjustable number of vertices, rotation and radius.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "polygon-folio.css",
+    "polygon-folio.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "polygon-folio"
+  }
+}
