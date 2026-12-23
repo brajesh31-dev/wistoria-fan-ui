@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-elective-planner",
+  "version": "0.1.0",
+  "description": "Choose fictional elective classes within a six-credit budget, see the remaining credits and remove selections.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "elective-planner.css",
+    "elective-planner.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "elective-planner"
+  }
+}
