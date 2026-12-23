@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-satchel-check",
+  "version": "0.1.0",
+  "description": "Pack fictional school items within a ten-point capacity; remove items and show remaining space.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "satchel-check.css",
+    "satchel-check.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "satchel-check"
+  }
+}
