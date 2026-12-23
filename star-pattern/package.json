@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-star-pattern",
+  "version": "0.1.0",
+  "description": "Create a decorative concentric star pattern with adjustable rings and alternating colors.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "star-pattern.css",
+    "star-pattern.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "star-pattern"
+  }
+}
