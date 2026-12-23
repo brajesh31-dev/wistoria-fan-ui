@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-glass-card-pairs",
+  "version": "0.1.0",
+  "description": "Reveal two decorative glass motif cards to find matching pairs and hide unmatched cards.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "glass-card-pairs.css",
+    "glass-card-pairs.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "glass-card-pairs"
+  }
+}
