@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/wistoria-club-notices",
+  "version": "0.1.0",
+  "description": "Filter fictional campus club notices by topic and day, and show an accurate matching count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "club-notices.css",
+    "club-notices.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wistoria-fan-ui.git",
+    "directory": "club-notices"
+  }
+}
