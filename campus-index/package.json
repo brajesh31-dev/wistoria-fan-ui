@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-campus-index",
   "version": "0.1.0",
   "description": "Select fictional campus buildings and highlight their location on an academic map with accessible coordinates.",
