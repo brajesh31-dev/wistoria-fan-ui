@@ -1,0 +1,52 @@
+{
+  "component": "pattern-complete",
+  "baseline": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "package": "@brajesh31-dev/wistoria-pattern-complete",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "next": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sequence": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "choices": {
+      "tag": "div",
+      "attributes": {
+        "class": "actions"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "next": "click: cycle fixed puzzle and reset feedback"
+  },
+  "runtime": "pattern-complete.js",
+  "illustration": "assets/pattern-complete.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
