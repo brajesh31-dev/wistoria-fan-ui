@@ -1,0 +1,70 @@
+{
+  "component": "symbol-sort",
+  "baseline": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "package": "@brajesh31-dev/wistoria-symbol-sort",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "token": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "\u25c6",
+          "label": "\u25c6"
+        },
+        {
+          "value": "\u25cb",
+          "label": "\u25cb"
+        },
+        {
+          "value": "\u25b2",
+          "label": "\u25b2"
+        }
+      ]
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "target": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "board": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "token": "read selected glyph on slot activation",
+    "undo": "click: restore last snapshot",
+    "reset": "click: clear board/history"
+  },
+  "runtime": "symbol-sort.js",
+  "illustration": "assets/symbol-sort.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
