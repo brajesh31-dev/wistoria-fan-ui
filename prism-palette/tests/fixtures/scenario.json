@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "prism-palette",
+  "sourceSha256": "813cb8fea3565287afa3254b524b9fe79465edb7280deec4a02affa921bd8b58",
+  "scenario": "Native hue/saturation set HSL colors of three fixed ornamental polygon faces with constant different lightness. Hue360 visual wrap, saturation zero gray. Decorative art only, no optical engineering, materials, physical instrumentation or targeting.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#color",
+      "expected": "HSL 160 / 55%"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#hue",
+        "value": "360"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#color",
+          "expected": "HSL 360 / 55%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sat",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#color",
+          "expected": "HSL 360 / 0%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#hue",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#color",
+          "expected": "HSL 0 / 0%"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
