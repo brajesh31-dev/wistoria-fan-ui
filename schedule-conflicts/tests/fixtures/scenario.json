@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "schedule-conflicts",
+  "sourceSha256": "749b345310810b2e50f108f59535ed36716d25c28990147aa1c8f2d9ad9faefe",
+  "scenario": "Four native ranges define two toy time windows on fixed 180-minute track; overlap is nonnegative intersection, touching endpoints zero. No actual schedule, booking, calendar or communication.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "15 min overlap"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "60"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0 min overlap"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "30 min overlap"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#bd",
+        "value": "15"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "15 min overlap"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
