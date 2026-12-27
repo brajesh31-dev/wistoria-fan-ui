@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "paper-folds",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "paper-folds.js",
+    "style": "paper-folds.css",
+    "art": "assets/paper-folds.webp",
+    "sha256": {
+      "index.html": "f7ad33bda6fdb1bf44d72aefcddc3bf48cd2161bcec449e04afe9a0d8eba58ab",
+      "paper-folds.js": "f80e3fdfaa7e5d55a5254bc10d90acaef91bbeb0a5b655ddeeaa8b239580af8c",
+      "paper-folds.css": "228bda1d01e0abf30729bd3e773dd7413b31517d896497129dcd4d2395e918f2",
+      "assets/paper-folds.webp": "5e29f4b2cd09e2d419de863f7b5937716491420fab912ced61c56bf0371e189a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-paper-folds",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "range",
+        "min": "3",
+        "max": "12"
+      }
+    },
+    {
+      "selector": "#angle",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "angle",
+        "type": "range",
+        "min": "30",
+        "max": "150"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#folds",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 230",
+        "id": "folds",
+        "aria-label": "Decorative paper fold fan"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native count/angle redraw abstract fan-shaped decorative sectors. Summary counts creases only; no practical paper construction, apparatus, weapon engineering, export or physical measurement."
+}
