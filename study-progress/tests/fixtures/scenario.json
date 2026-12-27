@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "component": "study-progress",
+  "scenario": "Source-specific Study Progress native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "17/35 PAGES"
+    },
+    {
+      "kind": "text",
+      "selector": "#overall",
+      "expected": "49% complete"
+    },
+    {
+      "kind": "count",
+      "selector": "#progress progress",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#research",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12/35 PAGES"
+        },
+        {
+          "kind": "text",
+          "selector": "#overall",
+          "expected": "34% complete"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#geometry",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "22/35 PAGES"
+        },
+        {
+          "kind": "text",
+          "selector": "#overall",
+          "expected": "63% complete"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#journal",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25/35 PAGES"
+        },
+        {
+          "kind": "text",
+          "selector": "#overall",
+          "expected": "71% complete"
+        }
+      ]
+    }
+  ]
+}
