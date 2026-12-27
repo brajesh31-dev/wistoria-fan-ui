@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-schedule-conflicts",
   "version": "0.1.0",
   "description": "Compare two fictional class time ranges and calculate their overlap on an actual timeline.",
