@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-paper-folds",
   "version": "0.1.0",
   "description": "Preview purely decorative folded paper with adjustable crease count and opening angle.",
