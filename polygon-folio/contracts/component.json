@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "polygon-folio",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "polygon-folio.js",
+    "style": "polygon-folio.css",
+    "art": "assets/polygon-folio.webp",
+    "sha256": {
+      "index.html": "d3a0eca5d5eb17734ed2de559d411271858c5a79ec9beb33704cc7c36ee52064",
+      "polygon-folio.js": "2a1188ac7e4db7aa830ba1528c0d698f2a403d1b0f430a8cad157312de514f69",
+      "polygon-folio.css": "deb1cb483208bd38cee6471797a3d9a8c4bfd8bf1f0e2730ef4767f7de9b2f0f",
+      "assets/polygon-folio.webp": "9449db5b384043c457208de83a1d787b4157a7df6f4c82991acdeec7f04288b9"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-polygon-folio",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#sides",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "sides",
+        "type": "range",
+        "min": "3",
+        "max": "16"
+      }
+    },
+    {
+      "selector": "#radius",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "radius",
+        "type": "range",
+        "min": "40",
+        "max": "110"
+      }
+    },
+    {
+      "selector": "#rotate",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "rotate",
+        "type": "range",
+        "min": "0",
+        "max": "180"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#polygon",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 260",
+        "id": "polygon",
+        "aria-label": "Decorative regular polygon"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native vertex count, radius and rotation redraw an abstract polygon, outline circle and vertex markers. Summary count not changed by radius/rotation. Educational decorative geometry only, no practical engineering/navigation."
+}
