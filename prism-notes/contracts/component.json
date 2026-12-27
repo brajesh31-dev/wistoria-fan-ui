@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "component": "prism-notes",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "prism-notes.js",
+    "style": "prism-notes.css",
+    "art": "assets/prism-notes.webp",
+    "sha256": {
+      "index.html": "42d03e75f8597d465e97ee88e7d89b2c82875f493d3b29b92c0f3e36144ececc",
+      "prism-notes.js": "82965e097093066daaa097f91b93a701e6df4ee02fce98f8a70fc87624315e17",
+      "prism-notes.css": "04d229df818ca3aa517870d77ba9f282fc5e5ea6ea687618b3596b828fba1340",
+      "assets/prism-notes.webp": "870aa824773bc01e3fdf864e6bb278e15096c45bb100cc5230e67b54ef38b6ce"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-prism-notes",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "title",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#category",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "category"
+      }
+    },
+    {
+      "selector": "#body",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "body",
+        "maxlength": "200"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    },
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add trims title/body, both required; selected category stored, duplicates allowed, fields retained. Remove splices chosen index. Export enabled nonempty, explicit local text handler exists but fixture never activates. Benign invented paper notes, no scientific procedures, records or messages."
+}
