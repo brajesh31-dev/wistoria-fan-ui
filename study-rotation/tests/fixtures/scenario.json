@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "study-rotation",
+  "sourceSha256": "4a4bef607f25bf6f6e6561f5c02e59a966a9c909bce11bd05226566df1760b37",
+  "scenario": "Four fictional profiles rotate across four task labels; completion matrix indexed profile and task, not visible round. Record/Unrecord and Rotate snapshot matrix/offset; Undo restores last snapshot, Reset empties matrix/history and returns round1. Held source-only due fixed named runtime and CSS portrait WebP. No actual pupils, attendance or scheduling.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/16 COMPLETE · ROUND 1"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#profiles .profile:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/16 COMPLETE · ROUND 1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#rotate"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/16 COMPLETE · ROUND 2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#profiles .profile:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/16 COMPLETE · ROUND 2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/16 COMPLETE · ROUND 2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/16 COMPLETE · ROUND 1"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
