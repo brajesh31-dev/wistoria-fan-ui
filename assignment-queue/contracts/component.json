@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "assignment-queue",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "assignment-queue.js",
+    "style": "assignment-queue.css",
+    "art": "assets/assignment-queue.webp",
+    "sha256": {
+      "index.html": "df1cdaca8664bbf3cd2f901c6d58438084930d25fef62c22c037fcce5d3a4ceb",
+      "assignment-queue.js": "bea993445d46b16e3c4bd76fc447fddf9cc7b43b6257050d8e7d7569ef2dc0a0",
+      "assignment-queue.css": "1d690a0bfb8bf38ec058ef76e012119ac9d4ff6a087b23679d2733e91e6d824b",
+      "assets/assignment-queue.webp": "5ade142903e1c0803ce511effe482c9075e97f47baafd9cf338b4123615d9ad7"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-assignment-queue",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#task",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "task",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#day",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "day",
+        "type": "range",
+        "min": "1",
+        "max": "7"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#process",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "process"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#queue",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "queue",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#last",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "last",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Initial mock days3/1, sort numeric day ascending with stable ties in current array order. Add trims task and selected day; duplicates allowed. Process removes earliest object to history; Undo appends latest processed to array, can change ties. No real scheduling or assignments."
+}
