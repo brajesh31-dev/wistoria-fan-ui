@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-elective-planner",
   "version": "0.1.0",
   "description": "Choose fictional elective classes within a six-credit budget, see the remaining credits and remove selections.",
