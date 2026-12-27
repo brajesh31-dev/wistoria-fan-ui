@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-study-rotation",
   "version": "0.1.0",
   "description": "Rotate four illustrated students through distinct peaceful study stations, record their completed lessons in a student-by-subject grid and undo each rotation or check-in.",
