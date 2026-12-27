@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "component": "friend-note",
+  "scenario": "Source-specific Friend Note native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#to",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#text",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#from",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#recipient",
+        "value": "Sample A"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#to",
+          "expected": "Dear Sample A,"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sender",
+        "value": "Sample B"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#from",
+          "expected": "From Sample B"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#text",
+          "expected": "Paper note"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#text",
+          "expected": ""
+        }
+      ]
+    }
+  ]
+}
