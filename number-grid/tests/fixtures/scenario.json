@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "component": "number-grid",
+  "scenario": "Source-specific Number Grid native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "IN PROGRESS"
+    },
+    {
+      "kind": "text",
+      "selector": "#moves",
+      "expected": "0 moves"
+    },
+    {
+      "kind": "count",
+      "selector": "#tiles button",
+      "expected": 9
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:last-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SOLVED"
+        },
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "1 moves"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:nth-child(8)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "IN PROGRESS"
+        },
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "2 moves"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "IN PROGRESS"
+        },
+        {
+          "kind": "text",
+          "selector": "#moves",
+          "expected": "0 moves"
+        }
+      ]
+    }
+  ]
+}
