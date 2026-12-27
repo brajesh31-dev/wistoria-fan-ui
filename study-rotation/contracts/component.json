@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "study-rotation",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "study-rotation.js",
+    "style": "study-rotation.css",
+    "art": "assets/study-rotation.webp",
+    "sha256": {
+      "index.html": "dcccf964faa5246e3c6e3bb8b6bfd8291fa7bef5ccf6cb2d02d0a6959abbffc2",
+      "study-rotation.js": "4a4bef607f25bf6f6e6561f5c02e59a966a9c909bce11bd05226566df1760b37",
+      "study-rotation.css": "6b95c827af2e672ea620dec55d706508592beafc6b1110aa0fd43e994ddee31c",
+      "assets/study-rotation.webp": "094171e437befa7cecc0dd835ae48d4e05dcf3ffc18b4e1ff3a075dd83377064"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-study-rotation",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#profiles",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "profiles",
+        "class": "profiles"
+      }
+    },
+    {
+      "selector": "#rotate",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "rotate"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#profiles",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "profiles",
+        "class": "profiles"
+      }
+    },
+    {
+      "selector": "#matrix",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "matrix",
+        "class": "matrix",
+        "aria-label": "Completed lesson matrix"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fictional profiles rotate across four task labels; completion matrix indexed profile and task, not visible round. Record/Unrecord and Rotate snapshot matrix/offset; Undo restores last snapshot, Reset empties matrix/history and returns round1. Held source-only due fixed named runtime and CSS portrait WebP. No actual pupils, attendance or scheduling."
+}
