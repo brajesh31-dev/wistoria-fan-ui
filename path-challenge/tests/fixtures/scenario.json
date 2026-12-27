@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "component": "path-challenge",
+  "scenario": "Source-specific Path Challenge native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "IN PROGRESS"
+    },
+    {
+      "kind": "text",
+      "selector": "#steps",
+      "expected": "0 steps"
+    },
+    {
+      "kind": "count",
+      "selector": "#maze span",
+      "expected": 16
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#up"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#steps",
+          "expected": "0 steps"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#right"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#steps",
+          "expected": "1 steps"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#down"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#steps",
+          "expected": "1 steps"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#steps",
+          "expected": "0 steps"
+        }
+      ]
+    }
+  ]
+}
