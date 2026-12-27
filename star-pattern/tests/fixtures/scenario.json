@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "star-pattern",
+  "sourceSha256": "9cf54f6c251d0a428b01cf830c69bc91c1a390968a0ce673dc9407084b4f7de8",
+  "scenario": "Native ring and point counts redraw nested star polygons; Alternate checkbox changes fill parity only, summary counts rings. No actual celestial data, navigation or manufacturing.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 RINGS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rings",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 RINGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 RINGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#alternate",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 RINGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rings",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 RINGS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
