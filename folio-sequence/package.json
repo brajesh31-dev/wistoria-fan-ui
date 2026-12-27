@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-folio-sequence",
   "version": "0.1.0",
   "description": "Reorder four caption cards into the sequence of a fictional academic project and check the result.",
