@@ -1,0 +1,72 @@
+{
+  "component": "satchel-check",
+  "baseline": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "package": "@brajesh31-dev/wistoria-satchel-check",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "item": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "3",
+          "label": "Books \u00b7 3"
+        },
+        {
+          "value": "2",
+          "label": "Notebook \u00b7 2"
+        },
+        {
+          "value": "1",
+          "label": "Pencils \u00b7 1"
+        }
+      ]
+    },
+    "pack": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "satchel": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "meter": {
+      "tag": "progress",
+      "attributes": {
+        "class": "meter",
+        "max": "10",
+        "value": "0"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "item": "read selected toy item on Pack",
+    "pack": "click: append if within10",
+    "reset": "click: empty list"
+  },
+  "runtime": "satchel-check.js",
+  "illustration": "assets/satchel-check.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
