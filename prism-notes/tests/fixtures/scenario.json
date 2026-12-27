@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "prism-notes",
+  "sourceSha256": "82965e097093066daaa097f91b93a701e6df4ee02fce98f8a70fc87624315e17",
+  "scenario": "Add trims title/body, both required; selected category stored, duplicates allowed, fields retained. Remove splices chosen index. Export enabled nonempty, explicit local text handler exists but fixture never activates. Benign invented paper notes, no scientific procedures, records or messages.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 NOTES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Sample folio"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "Invented paper note."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Remove Sample folio"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
