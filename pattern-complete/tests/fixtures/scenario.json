@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "component": "pattern-complete",
+  "scenario": "Source-specific Pattern Complete native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "SEQUENCE 1"
+    },
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "Choose shape"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#choices button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Correct"
+        },
+        {
+          "kind": "text",
+          "selector": "#sequence span:last-child",
+          "expected": "?"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#choices button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Try again"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SEQUENCE 2"
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Choose shape"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SEQUENCE 3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SEQUENCE 1"
+        }
+      ]
+    }
+  ]
+}
