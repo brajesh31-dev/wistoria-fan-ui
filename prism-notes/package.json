@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-prism-notes",
   "version": "0.1.0",
   "description": "Create fictional geometry study notes with a category, keep all entries in local session and download them as text.",
