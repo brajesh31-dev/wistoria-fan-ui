@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "elective-planner",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "elective-planner.js",
+    "style": "elective-planner.css",
+    "art": "assets/elective-planner.webp",
+    "sha256": {
+      "index.html": "49d48a534e08c84b3e5ae1efe4981add851075587b69660bd624badb240a9e3f",
+      "elective-planner.js": "584a9eed04690ff8e04c5f884ad6ac6ae201936aa6828dc9429a00e515992662",
+      "elective-planner.css": "bfca76746ec28ce5350b903c21dca41972677e6f850ac242a95412e5eaa8c8a1",
+      "assets/elective-planner.webp": "b519511b0328f9472d2c677c3e4e471a110840241435b340ebbdcab2a04eb01b"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-elective-planner",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#electives",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "electives",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#electives",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "electives",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#remaining",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "remaining",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Five fixed invented electives with mock credits, cap6. Click selected toggles off; click unselected accepts only if fits, otherwise error and no state change. Clear empties selection; previous status may remain. No actual admissions, student records or finances."
+}
