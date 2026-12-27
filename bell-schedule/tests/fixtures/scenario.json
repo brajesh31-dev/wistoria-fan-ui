@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "component": "bell-schedule",
+  "scenario": "Source-specific Bell Schedule native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 LESSONS"
+    },
+    {
+      "kind": "text",
+      "selector": "#bells .card:first-child",
+      "expected": "Class 1 \u00b7 08:30\u201309:15"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": "23:50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#bells .card:first-child",
+          "expected": "Class 1 \u00b7 23:50\u201300:35 next day"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#bells .card",
+          "expected": 0
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 LESSONS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": "08:30"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#bells .card",
+          "expected": 4
+        },
+        {
+          "kind": "text",
+          "selector": "#bells .card:first-child",
+          "expected": "Class 1 \u00b7 08:30\u201309:15"
+        }
+      ]
+    }
+  ]
+}
