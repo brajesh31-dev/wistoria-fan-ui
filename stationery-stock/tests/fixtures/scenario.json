@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "component": "stationery-stock",
+  "sourceSha256": "2c779149ed0758c3d86edbcf8166df26c38ed05e2cd894477837607d821a032e",
+  "scenario": "Fixed target Paper10/Pencils8/Folders6, initial7/4/6. Update selected count integer0–50; blank coerces zero, invalid silently ignored. Missing sums max(0,target-stock); surplus cannot offset another item. No real inventory, procurement or commerce.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#missing",
+      "expected": "7 missing items"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "7 missing items"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#set"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "4 missing items"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "4 missing items"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#set"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "14 missing items"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "51"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "14 missing items"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#set"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#missing",
+          "expected": "14 missing items"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
