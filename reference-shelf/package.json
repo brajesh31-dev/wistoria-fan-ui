@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-reference-shelf",
   "version": "0.1.0",
   "description": "Sort fictional reference books by height or title, reverse the order and view the illustrated shelf.",
