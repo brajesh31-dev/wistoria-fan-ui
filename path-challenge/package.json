@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-path-challenge",
   "version": "0.1.0",
   "description": "Guide a marker through a peaceful fictional academy path puzzle, count valid steps and reset.",
