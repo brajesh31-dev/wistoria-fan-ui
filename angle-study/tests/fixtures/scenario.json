@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "angle-study",
+  "sourceSha256": "fa6aeb08ab36005e5cf1cf324806d7949ee5702b2a07c3bf7cc1346844d19be0",
+  "scenario": "Two native sliders display abstract rays and shorter angular difference. Equal endpoint values yield zero. Toy geometry only, not real navigation, targeting, orientation measurement, weapon or engineering.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#difference",
+      "expected": "90° apart"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "120"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "0° apart"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "300"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "180° apart"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "300"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "0° apart"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
