@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-prism-palette",
   "version": "0.1.0",
   "description": "Adjust hue and saturation of a decorative digital prism and view its computed HSL swatch.",
