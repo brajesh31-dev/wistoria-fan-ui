@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "component": "schedule-conflicts",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "schedule-conflicts.js",
+    "style": "schedule-conflicts.css",
+    "art": "assets/schedule-conflicts.webp",
+    "sha256": {
+      "index.html": "f05009c399a0adb1f7c631c41a0c3f91c8d968f9dcd426b2500c9ac2951d1bca",
+      "schedule-conflicts.js": "749b345310810b2e50f108f59535ed36716d25c28990147aa1c8f2d9ad9faefe",
+      "schedule-conflicts.css": "8f6fb8cbbc81aa582a3fac5f0f821e20dddee744106623a373ef639b65b740f2",
+      "assets/schedule-conflicts.webp": "fe19bbe5ec9c52bd3889dffa8dbff040400c4d4e4861d8bd6e0f1e70b3883fb5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-schedule-conflicts",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "range",
+        "min": "0",
+        "max": "120"
+      }
+    },
+    {
+      "selector": "#ad",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ad",
+        "type": "range",
+        "min": "15",
+        "max": "60"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "range",
+        "min": "0",
+        "max": "120"
+      }
+    },
+    {
+      "selector": "#bd",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "bd",
+        "type": "range",
+        "min": "15",
+        "max": "60"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#timeline",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "timeline"
+      }
+    },
+    {
+      "selector": "#result",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "result",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four native ranges define two toy time windows on fixed 180-minute track; overlap is nonnegative intersection, touching endpoints zero. No actual schedule, booking, calendar or communication."
+}
