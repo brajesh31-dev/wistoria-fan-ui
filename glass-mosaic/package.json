@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-glass-mosaic",
   "version": "0.1.0",
   "description": "Paint decorative glass panes with optional vertical symmetry, count the painted panes and undo.",
