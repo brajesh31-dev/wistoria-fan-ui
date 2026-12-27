@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-stationery-stock",
   "version": "0.1.0",
   "description": "Compare fictional stock counts with target quantities and calculate the total shortage.",
