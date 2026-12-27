@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-assignment-queue",
   "version": "0.1.0",
   "description": "Prioritize fictional assignment slips by due day and process the earliest one; undo a processed entry.",
