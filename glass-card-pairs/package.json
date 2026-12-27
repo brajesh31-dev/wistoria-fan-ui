@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-glass-card-pairs",
   "version": "0.1.0",
   "description": "Reveal two decorative glass motif cards to find matching pairs and hide unmatched cards.",
