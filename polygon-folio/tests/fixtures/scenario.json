@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "polygon-folio",
+  "sourceSha256": "2a1188ac7e4db7aa830ba1528c0d698f2a403d1b0f430a8cad157312de514f69",
+  "scenario": "Native vertex count, radius and rotation redraw an abstract polygon, outline circle and vertex markers. Summary count not changed by radius/rotation. Educational decorative geometry only, no practical engineering/navigation.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 VERTICES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sides",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 VERTICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rotate",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 VERTICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#radius",
+        "value": "40"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 VERTICES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
