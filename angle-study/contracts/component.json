@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "angle-study",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "angle-study.js",
+    "style": "angle-study.css",
+    "art": "assets/angle-study.webp",
+    "sha256": {
+      "index.html": "867ea8f62e7c62edcc753d8adf8fe4163e510c3f45fb1ae57e9280ec658c2883",
+      "angle-study.js": "fa6aeb08ab36005e5cf1cf324806d7949ee5702b2a07c3bf7cc1346844d19be0",
+      "angle-study.css": "1d690a0bfb8bf38ec058ef76e012119ac9d4ff6a087b23679d2733e91e6d824b",
+      "assets/angle-study.webp": "b996dcfe8e2ad3c939410359b0f2d7065fafab94b0635eb64846c525a6548ad7"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-angle-study",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "range",
+        "min": "0",
+        "max": "360"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "range",
+        "min": "0",
+        "max": "360"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#angles",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 260",
+        "id": "angles",
+        "aria-label": "Decorative angular diagram"
+      }
+    },
+    {
+      "selector": "#difference",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "difference",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two native sliders display abstract rays and shorter angular difference. Equal endpoint values yield zero. Toy geometry only, not real navigation, targeting, orientation measurement, weapon or engineering."
+}
