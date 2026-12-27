@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-satchel-check",
   "version": "0.1.0",
   "description": "Pack fictional school items within a ten-point capacity; remove items and show remaining space.",
