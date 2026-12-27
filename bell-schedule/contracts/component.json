@@ -1,0 +1,63 @@
+{
+  "component": "bell-schedule",
+  "baseline": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "package": "@brajesh31-dev/wistoria-bell-schedule",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "start": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "08:30"
+      }
+    },
+    "lesson": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "20",
+        "max": "90",
+        "value": "45"
+      }
+    },
+    "break": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "30",
+        "value": "10"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "bells": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "start": "input: parse fictional start time",
+    "lesson": "input: lesson toy length",
+    "break": "input: inter-start gap"
+  },
+  "runtime": "bell-schedule.js",
+  "illustration": "assets/bell-schedule.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
