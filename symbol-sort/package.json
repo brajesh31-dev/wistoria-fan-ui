@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-symbol-sort",
   "version": "0.1.0",
   "description": "Place six decorative geometric tokens into a board to match a reference pattern, tally matches and undo each placement.",
