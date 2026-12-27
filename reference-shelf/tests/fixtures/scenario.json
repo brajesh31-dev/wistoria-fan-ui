@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "reference-shelf",
+  "sourceSha256": "279de88a2fb0421be98b0ff4141fbff335b9b4e282f37a00a9ccbd4d6ab4977b",
+  "scenario": "Four fixed fictional tuples sorted by title locale or numeric mock height. Reverse checkbox reverses derived ordering, retains sort key; source tuples unchanged. No real catalog or physical measurements.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "Atlas / Glass / History / Studies"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "height"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Glass / History / Atlas / Studies"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#reverse",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Studies / Atlas / History / Glass"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "title"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Studies / History / Glass / Atlas"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
