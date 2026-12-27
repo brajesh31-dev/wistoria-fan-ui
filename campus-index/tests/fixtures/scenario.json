@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "component": "campus-index",
+  "scenario": "Source-specific Campus Index native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#coordinate",
+      "expected": "A1 \u00b7 Library"
+    },
+    {
+      "kind": "count",
+      "selector": "#campus span",
+      "expected": 9
+    },
+    {
+      "kind": "count",
+      "selector": "#campus span[data-active=\"true\"]",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#building",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#coordinate",
+          "expected": "B2 \u00b7 Courtyard"
+        },
+        {
+          "kind": "text",
+          "selector": "#campus span[data-active=\"true\"]",
+          "expected": "Courtyard"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#building",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#coordinate",
+          "expected": "C3 \u00b7 Glass pavilion"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#building",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#coordinate",
+          "expected": "A1 \u00b7 Library"
+        }
+      ]
+    }
+  ]
+}
