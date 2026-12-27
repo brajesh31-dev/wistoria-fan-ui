@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "paper-folds",
+  "sourceSha256": "f80e3fdfaa7e5d55a5254bc10d90acaef91bbeb0a5b655ddeeaa8b239580af8c",
+  "scenario": "Native count/angle redraw abstract fan-shaped decorative sectors. Summary counts creases only; no practical paper construction, apparatus, weapon engineering, export or physical measurement.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 CREASES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CREASES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "150"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CREASES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 CREASES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
