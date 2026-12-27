@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "component": "club-notices",
+  "scenario": "Source-specific Club Notices native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 NOTICES"
+    },
+    {
+      "kind": "count",
+      "selector": "#notices .card",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#day",
+        "value": "Friday"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 NOTICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "garden"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 NOTICES"
+        },
+        {
+          "kind": "text",
+          "selector": "#notices .card",
+          "expected": "Garden drawing \u00b7 Friday"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#day",
+        "value": "Monday"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 NOTICES"
+        }
+      ]
+    }
+  ]
+}
