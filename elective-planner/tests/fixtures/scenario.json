@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "elective-planner",
+  "sourceSha256": "584a9eed04690ff8e04c5f884ad6ac6ae201936aa6828dc9429a00e515992662",
+  "scenario": "Five fixed invented electives with mock credits, cap6. Click selected toggles off; click unselected accepts only if fits, otherwise error and no state change. Clear empties selection; previous status may remain. No actual admissions, student records or finances.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 ELECTIVES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Geometry · 3 credits"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#remaining",
+          "expected": "3 credits left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Decorative glass · 3 credits"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#remaining",
+          "expected": "0 credits left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Campus journal · 1 credits"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Credit budget exceeded"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Geometry · 3 credits"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#remaining",
+          "expected": "3 credits left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ELECTIVES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
