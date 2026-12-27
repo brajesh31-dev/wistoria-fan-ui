@@ -35,35 +35,35 @@ The actual gallery categories:
 
 ## Components
 
-All source pages and 26 existing illustration references are preserved. Proposed package identities do not assert publication; Study Rotation remains source-only due fixed artwork and named runtime.
+All source pages and 26 existing illustration references are preserved. 24 individual original-code GitHub versions and the umbrella have been verified; Study Rotation remains source-only due fixed artwork and named runtime.
 
-| Group | Chapter and source art | Functional model | Proposed strict v0.1.0 |
+| Group | Chapter and source art | Functional model | Verified GitHub strict v0.1.0 |
 |---|---|---|---|
 | Academy | ![Existing Study Rotation illustration](study-rotation/assets/study-rotation.webp) [Study Rotation](study-rotation/) | Rotate four illustrated students through distinct peaceful study stations, record their completed lessons in a student-by-subject grid and undo each rotation or check-in. | Source-only (fixed CSS art/named runtime) |
-| Academy | ![Existing Elective Planner illustration](elective-planner/assets/elective-planner.webp) [Elective Planner](elective-planner/) | Choose fictional elective classes within a six-credit budget, see the remaining credits and remove selections. | @brajesh31-dev/wistoria-elective-planner@0.1.0 candidate |
-| Academy | ![Existing Reference Shelf illustration](reference-shelf/assets/reference-shelf.webp) [Reference Shelf](reference-shelf/) | Sort fictional reference books by height or title, reverse the order and view the illustrated shelf. | @brajesh31-dev/wistoria-reference-shelf@0.1.0 candidate |
-| Academy | ![Existing Schedule Conflicts illustration](schedule-conflicts/assets/schedule-conflicts.webp) [Schedule Conflicts](schedule-conflicts/) | Compare two fictional class time ranges and calculate their overlap on an actual timeline. | @brajesh31-dev/wistoria-schedule-conflicts@0.1.0 candidate |
-| Academy | ![Existing Prism Notes illustration](prism-notes/assets/prism-notes.webp) [Prism Notes](prism-notes/) | Create fictional geometry study notes with a category, keep all entries in local session and download them as text. | @brajesh31-dev/wistoria-prism-notes@0.1.0 candidate |
-| Academy | ![Existing Assignment Queue illustration](assignment-queue/assets/assignment-queue.webp) [Assignment Queue](assignment-queue/) | Prioritize fictional assignment slips by due day and process the earliest one; undo a processed entry. | @brajesh31-dev/wistoria-assignment-queue@0.1.0 candidate |
-| Academy | ![Existing Stationery Stock illustration](stationery-stock/assets/stationery-stock.webp) [Stationery Stock](stationery-stock/) | Compare fictional stock counts with target quantities and calculate the total shortage. | @brajesh31-dev/wistoria-stationery-stock@0.1.0 candidate |
-| Geometry | ![Existing Prism Palette illustration](prism-palette/assets/prism-palette.webp) [Prism Palette](prism-palette/) | Adjust hue and saturation of a decorative digital prism and view its computed HSL swatch. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-prism-palette@0.1.0 candidate |
-| Geometry | ![Existing Polygon Folio illustration](polygon-folio/assets/polygon-folio.webp) [Polygon Folio](polygon-folio/) | Draw a decorative regular polygon with adjustable number of vertices, rotation and radius. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-polygon-folio@0.1.0 candidate |
-| Geometry | ![Existing Glass Mosaic illustration](glass-mosaic/assets/glass-mosaic.webp) [Glass Mosaic](glass-mosaic/) | Paint decorative glass panes with optional vertical symmetry, count the painted panes and undo. | @brajesh31-dev/wistoria-glass-mosaic@0.1.0 candidate |
-| Geometry | ![Existing Angle Study illustration](angle-study/assets/angle-study.webp) [Angle Study](angle-study/) | Compare two decorative rays and calculate their smaller angular separation; visualize both rays. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-angle-study@0.1.0 candidate |
-| Geometry | ![Existing Star Pattern illustration](star-pattern/assets/star-pattern.webp) [Star Pattern](star-pattern/) | Create a decorative concentric star pattern with adjustable rings and alternating colors. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-star-pattern@0.1.0 candidate |
-| Geometry | ![Existing Paper Folds illustration](paper-folds/assets/paper-folds.webp) [Paper Folds](paper-folds/) | Preview purely decorative folded paper with adjustable crease count and opening angle. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-paper-folds@0.1.0 candidate |
-| Campus | ![Existing Satchel Check illustration](satchel-check/assets/satchel-check.webp) [Satchel Check](satchel-check/) | Pack fictional school items within a ten-point capacity; remove items and show remaining space. | @brajesh31-dev/wistoria-satchel-check@0.1.0 candidate |
-| Campus | ![Existing Campus Index illustration](campus-index/assets/campus-index.webp) [Campus Index](campus-index/) | Fixed paper-grid label and highlighted decorative cell; no actual floor plan or navigation. | @brajesh31-dev/wistoria-campus-index@0.1.0 candidate |
-| Campus | ![Existing Bell Schedule illustration](bell-schedule/assets/bell-schedule.webp) [Bell Schedule](bell-schedule/) | Calculate fictional class end times from a start time, lesson length and break duration; display four consecutive sessions. | @brajesh31-dev/wistoria-bell-schedule@0.1.0 candidate |
-| Campus | ![Existing Club Notices illustration](club-notices/assets/club-notices.webp) [Club Notices](club-notices/) | Filter fictional campus club notices by topic and day, and show an accurate matching count. | @brajesh31-dev/wistoria-club-notices@0.1.0 candidate |
-| Campus | ![Existing Study Progress illustration](study-progress/assets/study-progress.webp) [Study Progress](study-progress/) | Track fictional practice pages completed across three subjects, calculate an overall weighted percentage and show per-subject meters. | @brajesh31-dev/wistoria-study-progress@0.1.0 candidate |
-| Campus | ![Existing Friend Note illustration](friend-note/assets/friend-note.webp) [Friend Note](friend-note/) | Generic fictional recipient/message/sender preview, no actual sending or export. | @brajesh31-dev/wistoria-friend-note@0.1.0 candidate |
-| Puzzles | ![Existing Number Grid illustration](number-grid/assets/number-grid.webp) [Number Grid](number-grid/) | Slide neighboring numbered tiles into the empty position to solve a simple deterministic puzzle and count moves. | @brajesh31-dev/wistoria-number-grid@0.1.0 candidate |
-| Puzzles | ![Existing Glass Card Pairs illustration](glass-card-pairs/assets/glass-card-pairs.webp) [Glass Card Pairs](glass-card-pairs/) | Reveal two decorative glass motif cards to find matching pairs and hide unmatched cards. | @brajesh31-dev/wistoria-glass-card-pairs@0.1.0 candidate |
-| Puzzles | ![Existing Path Challenge illustration](path-challenge/assets/path-challenge.webp) [Path Challenge](path-challenge/) | Local paper marker puzzle with blocked moves ignored, no real directions or route. | @brajesh31-dev/wistoria-path-challenge@0.1.0 candidate |
-| Puzzles | ![Existing Pattern Complete illustration](pattern-complete/assets/pattern-complete.webp) [Pattern Complete](pattern-complete/) | Identify the missing decorative shape in repeating sequences and check the answer. | @brajesh31-dev/wistoria-pattern-complete@0.1.0 candidate |
-| Puzzles | ![Existing Symbol Sort illustration](symbol-sort/assets/symbol-sort.webp) [Symbol Sort](symbol-sort/) | Place six decorative geometric tokens into a board to match a reference pattern, tally matches and undo each placement. | @brajesh31-dev/wistoria-symbol-sort@0.1.0 candidate |
-| Puzzles | ![Existing Folio Sequence illustration](folio-sequence/assets/folio-sequence.webp) [Folio Sequence](folio-sequence/) | Reorder four caption cards into the sequence of a fictional academic project and check the result. | @brajesh31-dev/wistoria-folio-sequence@0.1.0 candidate |
+| Academy | ![Existing Elective Planner illustration](elective-planner/assets/elective-planner.webp) [Elective Planner](elective-planner/) | Choose fictional elective classes within a six-credit budget, see the remaining credits and remove selections. | @brajesh31-dev/wistoria-elective-planner@0.1.0 (GitHub verified) |
+| Academy | ![Existing Reference Shelf illustration](reference-shelf/assets/reference-shelf.webp) [Reference Shelf](reference-shelf/) | Sort fictional reference books by height or title, reverse the order and view the illustrated shelf. | @brajesh31-dev/wistoria-reference-shelf@0.1.0 (GitHub verified) |
+| Academy | ![Existing Schedule Conflicts illustration](schedule-conflicts/assets/schedule-conflicts.webp) [Schedule Conflicts](schedule-conflicts/) | Compare two fictional class time ranges and calculate their overlap on an actual timeline. | @brajesh31-dev/wistoria-schedule-conflicts@0.1.0 (GitHub verified) |
+| Academy | ![Existing Prism Notes illustration](prism-notes/assets/prism-notes.webp) [Prism Notes](prism-notes/) | Create fictional geometry study notes with a category, keep all entries in local session and download them as text. | @brajesh31-dev/wistoria-prism-notes@0.1.0 (GitHub verified) |
+| Academy | ![Existing Assignment Queue illustration](assignment-queue/assets/assignment-queue.webp) [Assignment Queue](assignment-queue/) | Prioritize fictional assignment slips by due day and process the earliest one; undo a processed entry. | @brajesh31-dev/wistoria-assignment-queue@0.1.0 (GitHub verified) |
+| Academy | ![Existing Stationery Stock illustration](stationery-stock/assets/stationery-stock.webp) [Stationery Stock](stationery-stock/) | Compare fictional stock counts with target quantities and calculate the total shortage. | @brajesh31-dev/wistoria-stationery-stock@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Prism Palette illustration](prism-palette/assets/prism-palette.webp) [Prism Palette](prism-palette/) | Adjust hue and saturation of a decorative digital prism and view its computed HSL swatch. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-prism-palette@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Polygon Folio illustration](polygon-folio/assets/polygon-folio.webp) [Polygon Folio](polygon-folio/) | Draw a decorative regular polygon with adjustable number of vertices, rotation and radius. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-polygon-folio@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Glass Mosaic illustration](glass-mosaic/assets/glass-mosaic.webp) [Glass Mosaic](glass-mosaic/) | Paint decorative glass panes with optional vertical symmetry, count the painted panes and undo. | @brajesh31-dev/wistoria-glass-mosaic@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Angle Study illustration](angle-study/assets/angle-study.webp) [Angle Study](angle-study/) | Compare two decorative rays and calculate their smaller angular separation; visualize both rays. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-angle-study@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Star Pattern illustration](star-pattern/assets/star-pattern.webp) [Star Pattern](star-pattern/) | Create a decorative concentric star pattern with adjustable rings and alternating colors. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-star-pattern@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Paper Folds illustration](paper-folds/assets/paper-folds.webp) [Paper Folds](paper-folds/) | Preview purely decorative folded paper with adjustable crease count and opening angle. Pure decorative graphics only; no practical engineering, navigation or targeting. | @brajesh31-dev/wistoria-paper-folds@0.1.0 (GitHub verified) |
+| Campus | ![Existing Satchel Check illustration](satchel-check/assets/satchel-check.webp) [Satchel Check](satchel-check/) | Pack fictional school items within a ten-point capacity; remove items and show remaining space. | @brajesh31-dev/wistoria-satchel-check@0.1.0 (GitHub verified) |
+| Campus | ![Existing Campus Index illustration](campus-index/assets/campus-index.webp) [Campus Index](campus-index/) | Fixed paper-grid label and highlighted decorative cell; no actual floor plan or navigation. | @brajesh31-dev/wistoria-campus-index@0.1.0 (GitHub verified) |
+| Campus | ![Existing Bell Schedule illustration](bell-schedule/assets/bell-schedule.webp) [Bell Schedule](bell-schedule/) | Calculate fictional class end times from a start time, lesson length and break duration; display four consecutive sessions. | @brajesh31-dev/wistoria-bell-schedule@0.1.0 (GitHub verified) |
+| Campus | ![Existing Club Notices illustration](club-notices/assets/club-notices.webp) [Club Notices](club-notices/) | Filter fictional campus club notices by topic and day, and show an accurate matching count. | @brajesh31-dev/wistoria-club-notices@0.1.0 (GitHub verified) |
+| Campus | ![Existing Study Progress illustration](study-progress/assets/study-progress.webp) [Study Progress](study-progress/) | Track fictional practice pages completed across three subjects, calculate an overall weighted percentage and show per-subject meters. | @brajesh31-dev/wistoria-study-progress@0.1.0 (GitHub verified) |
+| Campus | ![Existing Friend Note illustration](friend-note/assets/friend-note.webp) [Friend Note](friend-note/) | Generic fictional recipient/message/sender preview, no actual sending or export. | @brajesh31-dev/wistoria-friend-note@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Number Grid illustration](number-grid/assets/number-grid.webp) [Number Grid](number-grid/) | Slide neighboring numbered tiles into the empty position to solve a simple deterministic puzzle and count moves. | @brajesh31-dev/wistoria-number-grid@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Glass Card Pairs illustration](glass-card-pairs/assets/glass-card-pairs.webp) [Glass Card Pairs](glass-card-pairs/) | Reveal two decorative glass motif cards to find matching pairs and hide unmatched cards. | @brajesh31-dev/wistoria-glass-card-pairs@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Path Challenge illustration](path-challenge/assets/path-challenge.webp) [Path Challenge](path-challenge/) | Local paper marker puzzle with blocked moves ignored, no real directions or route. | @brajesh31-dev/wistoria-path-challenge@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Pattern Complete illustration](pattern-complete/assets/pattern-complete.webp) [Pattern Complete](pattern-complete/) | Identify the missing decorative shape in repeating sequences and check the answer. | @brajesh31-dev/wistoria-pattern-complete@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Symbol Sort illustration](symbol-sort/assets/symbol-sort.webp) [Symbol Sort](symbol-sort/) | Place six decorative geometric tokens into a board to match a reference pattern, tally matches and undo each placement. | @brajesh31-dev/wistoria-symbol-sort@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Folio Sequence illustration](folio-sequence/assets/folio-sequence.webp) [Folio Sequence](folio-sequence/) | Reorder four caption cards into the sequence of a fictional academic project and check the result. | @brajesh31-dev/wistoria-folio-sequence@0.1.0 (GitHub verified) |
 
 ## Worked chapter recipes
 
@@ -281,7 +281,7 @@ flowchart TD
   D --> E[Fictional local state]
   E --> F[Text, CSS or decorative SVG]
   E --> G[Optional local file definition]
-  H[Strict candidate archive] --> I[Actual installed JS and CSS]
+  H[Strict original-code archive] --> I[Actual installed JS and CSS]
   I --> J[Compatible isolated host document]
   J --> K[Exact response bytes and state evidence]
 ```
@@ -290,13 +290,13 @@ Strict consumers supply their own compatible labels, IDs, cleared visuals and lo
 
 ## Strict distribution
 
-Baseline 5cb3221ad55258bb7e46d58fada41ca1380addfd. This audit establishes no historical release or registry availability; original manifest version is not publication. Private source guards are planned for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not candidate proof.
+Baseline 5cb3221ad55258bb7e46d58fada41ca1380addfd. This audit establishes no historical release or registry availability; original manifest version is not publication. Private source guards are enabled for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not strict original-code distribution proof.
 
-Proposed strict v0.1.0: 24 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/wistoria-fan-ui; Study Rotation held source-only because of fixed artwork and named runtime. Friend Note generic host values should be neutral. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) imply 25 identities each, 75 offline archive variants once built and verified (50 personal and organization npm forms, 25 GitHub form). Public npm staging deferred.
+Verified GitHub strict v0.1.0: 24 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/wistoria-fan-ui; Study Rotation held source-only because of fixed artwork and named runtime. Friend Note generic host values should be neutral. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) contain 25 identities each, 75 offline-verified archive variants (50 personal and organization npm forms, 25 GitHub form). Public npm staging deferred.
 
 Strict packages omit HTML, all source or neutral replacement art, examples, new source-side types, named franchise values, media/audio/tools/dependencies. Allow exact original eligible scripts/styles, approved code-focused docs/license/metadata only.
 
-When an actual verified archive exists, install in isolated consumer:
+For a verified release archive, install in isolated consumer:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
@@ -308,7 +308,7 @@ Existing suite defines all 25 chapters at 930, 390 and 320 CSS pixels (75 cases)
 
     TEST_ONLY=stationery-stock,glass-mosaic,number-grid node tools/test-components.cjs
 
-Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict candidate verification. Do not claim source/browser, Pages, CodeQL/advisory, release or package verification from documentation. See [Testing](docs/TESTING.md).
+Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict candidate verification. Separate hosted verification and actual registry/release evidence are recorded below. See [Testing](docs/TESTING.md).
 
 Native labels and focus-visible styles, text count/validation, keyboard controls and reduced motion require actual review. Rebuilt profile, note rows, glass cells and puzzle controls may replace focused nodes; test after updates. Decorative geometry and toy page/credit counts are not real student assessments, engineering or navigation guidance. No certification. See [Accessibility](docs/ACCESSIBILITY.md).
 
@@ -317,10 +317,20 @@ Native labels and focus-visible styles, text count/validation, keyboard controls
 | Guide | Purpose |
 |---|---|
 | [Architecture](docs/ARCHITECTURE.md), [Installation](docs/INSTALLATION.md) | Native source and strict host |
-| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict candidate and independent evidence |
+| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict original-code and independent evidence |
 | [Testing](docs/TESTING.md), [Accessibility](docs/ACCESSIBILITY.md) | Native state and remaining limits |
 | [Security](SECURITY.md), [Privacy](PRIVACY.md) | Private reports and synthetic local data |
 | [Design](DESIGN.md), [Notice](NOTICE.md), [License](LICENSE) | Rights and design |
 | [Contributing](CONTRIBUTING.md), [Support](SUPPORT.md), [Conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md) | Meaningful maintenance |
 
 No actual records, commerce, finances, health assessment, reservations, communications, weapon engineering, navigation, targeting, music/audio or file export performed by this audit.
+
+## Verified distribution
+
+The [release inventory](docs/STAGING-INVENTORY.md) records 25 public GitHub package versions and named prereleases (24 controls plus umbrella) with 75 matching release attachments; 50 npm scope-specific archives are prepared offline, not submitted.
+
+    npm install @brajesh31-dev/wistoria-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+### Public versioned downloads
+
+[Umbrella v0.1.0 archive](https://github.com/brajesh31-dev/wistoria-fan-ui/releases/download/v0.1.0/brajesh31-dev-wistoria-fan-ui-0.1.0.tgz) · [Glass Mosaic v0.1.0 archive](https://github.com/brajesh31-dev/wistoria-fan-ui/releases/download/glass-mosaic-v0.1.0/brajesh31-dev-wistoria-glass-mosaic-0.1.0.tgz). Both downloaded without authentication, matched their recorded SHA-256, and installed independently in clean offline consumers with scripts disabled. GitHub Packages may require registry authentication; use versioned release links rather than Latest for previews.
