@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "prism-palette",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "prism-palette.js",
+    "style": "prism-palette.css",
+    "art": "assets/prism-palette.webp",
+    "sha256": {
+      "index.html": "a6ddab180efffe5bc9a64e85a2afa03be42c932b8e048a3d96607ab1e17dbc76",
+      "prism-palette.js": "813cb8fea3565287afa3254b524b9fe79465edb7280deec4a02affa921bd8b58",
+      "prism-palette.css": "228bda1d01e0abf30729bd3e773dd7413b31517d896497129dcd4d2395e918f2",
+      "assets/prism-palette.webp": "7f7644a8a51209ec0272c5fb9e106142cdc8d057ea3b281380d4ed56e800b078"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-prism-palette",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#hue",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "hue",
+        "type": "range",
+        "min": "0",
+        "max": "360"
+      }
+    },
+    {
+      "selector": "#sat",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "sat",
+        "type": "range",
+        "min": "0",
+        "max": "100"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#prism",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 220",
+        "id": "prism",
+        "aria-label": "Decorative prism"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "color",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native hue/saturation set HSL colors of three fixed ornamental polygon faces with constant different lightness. Hue360 visual wrap, saturation zero gray. Decorative art only, no optical engineering, materials, physical instrumentation or targeting."
+}
