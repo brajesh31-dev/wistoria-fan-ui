@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-angle-study",
   "version": "0.1.0",
   "description": "Compare two decorative rays and calculate their smaller angular separation; visualize both rays.",
