@@ -1,0 +1,71 @@
+{
+  "component": "study-progress",
+  "baseline": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "package": "@brajesh31-dev/wistoria-study-progress",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "research": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "10",
+        "value": "5"
+      }
+    },
+    "geometry": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "20",
+        "value": "10"
+      }
+    },
+    "journal": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "5",
+        "value": "2"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "progress": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "overall": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "research": "input: fictional Research count",
+    "geometry": "input: fictional Geometry count",
+    "journal": "input: fictional Journal count"
+  },
+  "runtime": "study-progress.js",
+  "illustration": "assets/study-progress.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
