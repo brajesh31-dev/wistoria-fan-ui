@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-study-progress",
   "version": "0.1.0",
   "description": "Track fictional practice pages completed across three subjects, calculate an overall weighted percentage and show per-subject meters.",
