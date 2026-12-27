@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "assignment-queue",
+  "sourceSha256": "bea993445d46b16e3c4bd76fc447fddf9cc7b43b6257050d8e7d7569ef2dc0a0",
+  "scenario": "Initial mock days3/1, sort numeric day ascending with stable ties in current array order. Add trims task and selected day; duplicates allowed. Process removes earliest object to history; Undo appends latest processed to array, can change ties. No real scheduling or assignments.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 WAITING"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#process"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#last",
+          "expected": "Last processed: Draw folio"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 WAITING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 WAITING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#process"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#last",
+          "expected": "Last processed: Draw folio"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
