@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "star-pattern",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "star-pattern.js",
+    "style": "star-pattern.css",
+    "art": "assets/star-pattern.webp",
+    "sha256": {
+      "index.html": "60fd3c3d1916e0e56d0bc87059471ccfd11c497a09cc6483034a2e38e0758218",
+      "star-pattern.js": "9cf54f6c251d0a428b01cf830c69bc91c1a390968a0ce673dc9407084b4f7de8",
+      "star-pattern.css": "bfca76746ec28ce5350b903c21dca41972677e6f850ac242a95412e5eaa8c8a1",
+      "assets/star-pattern.webp": "98bcb2b2a3d32e17f2c5d65b01a79d0de3424e2a0a8bd036b7b5f7c72fc0018a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-star-pattern",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#rings",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "rings",
+        "type": "range",
+        "min": "1",
+        "max": "5"
+      }
+    },
+    {
+      "selector": "#points",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "points",
+        "type": "range",
+        "min": "4",
+        "max": "12"
+      }
+    },
+    {
+      "selector": "#alternate",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "alternate",
+        "type": "checkbox",
+        "checked": null
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#pattern",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 260",
+        "id": "pattern",
+        "aria-label": "Decorative star pattern"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native ring and point counts redraw nested star polygons; Alternate checkbox changes fill parity only, summary counts rings. No actual celestial data, navigation or manufacturing."
+}
