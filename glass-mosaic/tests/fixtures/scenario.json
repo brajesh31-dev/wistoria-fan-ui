@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "glass-mosaic",
+  "sourceSha256": "3ccc47ced2ee069168936b22fba497806be56e3527ab62b227c996b10bf6cc3a",
+  "scenario": "Sixteen mock panes start cream. Every click snapshots and paints selected pane; mirror reflects vertical counterpart for future clicks only. Same-value paints still add history. Clear snapshots then resets cream; Undo restores including Clear. No physical glass production or engineering.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 PAINTED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Pane 1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 PAINTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 PAINTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 PAINTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#mirror",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 PAINTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Pane 2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 PAINTED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
