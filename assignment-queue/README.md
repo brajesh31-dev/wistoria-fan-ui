@@ -32,7 +32,7 @@ Open [index.html](index.html) or serve authorized source. Deferred [classic scri
 
 ## Distribution and rights
 
-Proposed strict v0.1.0 exact original JS/CSS plus metadata/software license only. Excludes HTML, artwork, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized markup required; actual publication pending and public npm deferred.
+Verified GitHub strict v0.1.0 exact original JS/CSS plus metadata/software license only. Excludes HTML, artwork, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized markup required; GitHub version and named prerelease separately verified; public npm deferred.
 
 Only after verified actual publication, visibility and authentication:
 
@@ -41,3 +41,7 @@ npm install @brajesh31-dev/wistoria-assignment-queue@0.1.0 --registry=https://np
 ```
 
 Original generated fan-inspired illustration; unofficial project not endorsed by rights holders. MIT covers original software, not anime IP or artwork. [LICENSE](LICENSE) · [repository README](../README.md). Benign fictional paper, study and decorative geometry only.
+
+### Versioned release download
+
+[Download the exact original-code archive](https://github.com/brajesh31-dev/wistoria-fan-ui/releases/download/assignment-queue-v0.1.0/brajesh31-dev-wistoria-assignment-queue-0.1.0.tgz). Verify its SHA-256 against the [verified inventory](../docs/STAGING-GITHUB.md), then install the local archive with scripts disabled. GitHub Packages registry installation may require authentication; release downloads are a separate public route. Public npm remains unsubmitted.
