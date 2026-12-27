@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/wistoria-pattern-complete",
   "version": "0.1.0",
   "description": "Identify the missing decorative shape in repeating sequences and check the answer.",
