@@ -1,5 +1,39 @@
 # Paper Folds
 
+![Existing authorized source illustration](assets/paper-folds.webp)
+
 Preview purely decorative folded paper with adjustable crease count and opening angle.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional peaceful academy model only.
+[API](API.md) · [USAGE](USAGE.md) · [ACCESSIBILITY](ACCESSIBILITY.md) · [INTEGRATION](INTEGRATION.md) · [DESIGN-TOKENS](DESIGN-TOKENS.md) · [DATA-CONTRACT](DATA-CONTRACT.md) · [TROUBLESHOOTING](TROUBLESHOOTING.md) · [TESTING](TESTING.md)
+
+## Actual interaction
+
+Native count/angle redraw abstract fan-shaped decorative sectors. Summary counts creases only; no practical paper construction, apparatus, weapon engineering, export or physical measurement.
+
+Abstract decorative paper fan sectors.
+
+Open [index.html](index.html) or serve authorized source. Deferred [classic script](paper-folds.js) uses native document-wide selectors. No runtime dependencies, exported API, custom element, persistence or network. Reload restores local state.
+
+## Controls and outputs
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#count` | `HTMLInputElement` | type=range, min=3, max=12 |
+| `#angle` | `HTMLInputElement` | type=range, min=30, max=150 |
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#folds` | `SVGSVGElement` | aria-label=Decorative paper fold fan |
+| `#summary` | `HTMLSpanElement` |  |
+
+## Distribution and rights
+
+Proposed strict v0.1.0 exact original JS/CSS plus metadata/software license only. Excludes HTML, artwork, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized markup required; actual publication pending and public npm deferred.
+
+Only after verified actual publication, visibility and authentication:
+
+```sh
+npm install @brajesh31-dev/wistoria-paper-folds@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+Original generated fan-inspired illustration; unofficial project not endorsed by rights holders. MIT covers original software, not anime IP or artwork. [LICENSE](LICENSE) · [repository README](../README.md). Benign fictional paper, study and decorative geometry only.
