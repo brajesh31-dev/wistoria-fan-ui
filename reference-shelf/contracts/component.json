@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "reference-shelf",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "reference-shelf.js",
+    "style": "reference-shelf.css",
+    "art": "assets/reference-shelf.webp",
+    "sha256": {
+      "index.html": "90bc43a2f618f54e827849c0ab8a1464d9c3dff93277b82207a4974fc3da76ec",
+      "reference-shelf.js": "279de88a2fb0421be98b0ff4141fbff335b9b4e282f37a00a9ccbd4d6ab4977b",
+      "reference-shelf.css": "f4db98203927ddc3c0c0d03cf1def85147aaf89f8ae6e3693a2abd3c71814c0b",
+      "assets/reference-shelf.webp": "18774ad5faab9b3200c4c431dc55c1818ada732f32570b23ec8fad06c0c9cd0e"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-reference-shelf",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    },
+    {
+      "selector": "#reverse",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "reverse",
+        "type": "checkbox"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#shelf",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "shelf",
+        "class": "shelf"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed fictional tuples sorted by title locale or numeric mock height. Reverse checkbox reverses derived ordering, retains sort key; source tuples unchanged. No real catalog or physical measurements."
+}
