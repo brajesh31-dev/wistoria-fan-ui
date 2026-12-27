@@ -1,0 +1,1146 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "repo": "brajesh31-dev/wistoria-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "00c9adc4ca691fbdc824b3eef54fc157f2a89572f9e67f02b4d7a3801a5c1db7",
+  "umbrellaBaseName": "wistoria-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "study-rotation",
+      "reasons": [
+        "CSS references excluded fan artwork assets/study-rotation.webp; JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "study-rotation/study-rotation.js": "4a4bef607f25bf6f6e6561f5c02e59a966a9c909bce11bd05226566df1760b37",
+        "study-rotation/study-rotation.css": "6b95c827af2e672ea620dec55d706508592beafc6b1110aa0fd43e994ddee31c"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "angle-study",
+      "baseName": "wistoria-angle-study",
+      "description": "Compare two decorative rays and calculate their smaller angular separation; visualize both rays.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "angles",
+          "element": "svg",
+          "viewbox": "0 0 260 260",
+          "aria-label": "Decorative angular diagram"
+        },
+        {
+          "id": "difference",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "120",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "angle-study/angle-study.js": "fa6aeb08ab36005e5cf1cf324806d7949ee5702b2a07c3bf7cc1346844d19be0",
+        "angle-study/angle-study.css": "1d690a0bfb8bf38ec058ef76e012119ac9d4ff6a087b23679d2733e91e6d824b"
+      }
+    },
+    {
+      "slug": "assignment-queue",
+      "baseName": "wistoria-assignment-queue",
+      "description": "Prioritize fictional assignment slips by due day and process the earliest one; undo a processed entry.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "queue",
+          "element": "div"
+        },
+        {
+          "id": "last",
+          "element": "p"
+        },
+        {
+          "id": "task",
+          "element": "input",
+          "value": "Library diagram",
+          "maxlength": "45"
+        },
+        {
+          "id": "day",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "1",
+          "max": "7"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "process",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "assignment-queue/assignment-queue.js": "bea993445d46b16e3c4bd76fc447fddf9cc7b43b6257050d8e7d7569ef2dc0a0",
+        "assignment-queue/assignment-queue.css": "1d690a0bfb8bf38ec058ef76e012119ac9d4ff6a087b23679d2733e91e6d824b"
+      }
+    },
+    {
+      "slug": "bell-schedule",
+      "baseName": "wistoria-bell-schedule",
+      "description": "Calculate fictional class end times from a start time, lesson length and break duration; display four consecutive sessions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bells",
+          "element": "div"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "time",
+          "value": "08:30"
+        },
+        {
+          "id": "lesson",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "20",
+          "max": "90"
+        },
+        {
+          "id": "break",
+          "element": "input",
+          "type": "range",
+          "value": "10",
+          "min": "0",
+          "max": "30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bell-schedule/bell-schedule.js": "439fe385318efb817a0b4934578b948ea5368884e1ede0429750927e8a00f0e8",
+        "bell-schedule/bell-schedule.css": "1d690a0bfb8bf38ec058ef76e012119ac9d4ff6a087b23679d2733e91e6d824b"
+      }
+    },
+    {
+      "slug": "campus-index",
+      "baseName": "wistoria-campus-index",
+      "description": "Select fictional campus buildings and highlight their location on an academic map with accessible coordinates.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "campus",
+          "element": "div"
+        },
+        {
+          "id": "coordinate",
+          "element": "p"
+        },
+        {
+          "id": "building",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "4"
+            },
+            {
+              "value": "6"
+            },
+            {
+              "value": "8"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "campus-index/campus-index.js": "2cc5170e2079d362bb6a5d43f50d702b85519bafe312c6368c98e96b6c1a8ec0",
+        "campus-index/campus-index.css": "219fddea73d1c2a01b6caa416b32bd067aa4287b83b31c723315c6e5314633c7"
+      }
+    },
+    {
+      "slug": "club-notices",
+      "baseName": "wistoria-club-notices",
+      "description": "Filter fictional campus club notices by topic and day, and show an accurate matching count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notices",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "day",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Monday"
+            },
+            {
+              "value": "Tuesday"
+            },
+            {
+              "value": "Friday"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "club-notices/club-notices.js": "ecbcac2cc5c5132f72f9383e77d51e83d3a66686f0a8f47bfc45314a6bf23ca3",
+        "club-notices/club-notices.css": "bfca76746ec28ce5350b903c21dca41972677e6f850ac242a95412e5eaa8c8a1"
+      }
+    },
+    {
+      "slug": "elective-planner",
+      "baseName": "wistoria-elective-planner",
+      "description": "Choose fictional elective classes within a six-credit budget, see the remaining credits and remove selections.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "electives",
+          "element": "div"
+        },
+        {
+          "id": "remaining",
+          "element": "p"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "elective-planner/elective-planner.js": "584a9eed04690ff8e04c5f884ad6ac6ae201936aa6828dc9429a00e515992662",
+        "elective-planner/elective-planner.css": "bfca76746ec28ce5350b903c21dca41972677e6f850ac242a95412e5eaa8c8a1"
+      }
+    },
+    {
+      "slug": "folio-sequence",
+      "baseName": "wistoria-folio-sequence",
+      "description": "Reorder four caption cards into the sequence of a fictional academic project and check the result.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sequence",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-sequence/folio-sequence.js": "0067d43532fdcb19291ee0c7e10e13833c508dd58f28550053bb80a884e8750b",
+        "folio-sequence/folio-sequence.css": "91d4ab0d86ba514fadf04f84358dad589e521293a94a01dc9fdd502ff0464f00"
+      }
+    },
+    {
+      "slug": "friend-note",
+      "baseName": "wistoria-friend-note",
+      "description": "Compose a friendly fictional academic note with a live preview and download a local plain-text copy.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "to",
+          "element": "h2"
+        },
+        {
+          "id": "text",
+          "element": "p"
+        },
+        {
+          "id": "from",
+          "element": "p"
+        },
+        {
+          "id": "recipient",
+          "element": "input",
+          "value": "Recipient A",
+          "maxlength": "35"
+        },
+        {
+          "id": "message",
+          "element": "textarea",
+          "maxlength": "200",
+          "value": "Good luck with the library project."
+        },
+        {
+          "id": "sender",
+          "element": "input",
+          "value": "Sender A",
+          "maxlength": "35"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "friend-note/friend-note.js": "90aabe8537e45da8ce171bcb6441e6c26c2ccc92bcb3306962f6cdcbd59ae542",
+        "friend-note/friend-note.css": "eaab78b2ac9efde9146168bf1e1a5e12b752688ca6df44a4058553e31f1751a2"
+      }
+    },
+    {
+      "slug": "glass-card-pairs",
+      "baseName": "wistoria-glass-card-pairs",
+      "description": "Reveal two decorative glass motif cards to find matching pairs and hide unmatched cards.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pairs",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "glass-card-pairs/glass-card-pairs.js": "0df9db186f8d76d05d5babb175100669649fd0278e2c3447c1fdff23fafe8226",
+        "glass-card-pairs/glass-card-pairs.css": "2c9444b632b24198035f0ce8e49c848cfd78c2995d4a0ee233f74bd52f779843"
+      }
+    },
+    {
+      "slug": "glass-mosaic",
+      "baseName": "wistoria-glass-mosaic",
+      "description": "Paint decorative glass panes with optional vertical symmetry, count the painted panes and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "glass",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#28645e"
+            },
+            {
+              "value": "#315f84"
+            },
+            {
+              "value": "#c2a56c"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "glass-mosaic/glass-mosaic.js": "3ccc47ced2ee069168936b22fba497806be56e3527ab62b227c996b10bf6cc3a",
+        "glass-mosaic/glass-mosaic.css": "12a13fd1c295f6d4eac16835c3e7737d69f8d2b37f11dd5e991aba951923c696"
+      }
+    },
+    {
+      "slug": "number-grid",
+      "baseName": "wistoria-number-grid",
+      "description": "Slide neighboring numbered tiles into the empty position to solve a simple deterministic puzzle and count moves.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "moves",
+          "element": "p"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "number-grid/number-grid.js": "dd37fbb2182605217a9f94eaefeb8eaec9702436e1cf2641aac1f1b805c859c1",
+        "number-grid/number-grid.css": "215c2a33d467cee1a942ef72dc431ea3c6904d1e489d56aa6005250fcb04ee86"
+      }
+    },
+    {
+      "slug": "paper-folds",
+      "baseName": "wistoria-paper-folds",
+      "description": "Preview purely decorative folded paper with adjustable crease count and opening angle.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "folds",
+          "element": "svg",
+          "viewbox": "0 0 260 230",
+          "aria-label": "Decorative paper fold fan"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "100",
+          "min": "30",
+          "max": "150"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-folds/paper-folds.js": "f80e3fdfaa7e5d55a5254bc10d90acaef91bbeb0a5b655ddeeaa8b239580af8c",
+        "paper-folds/paper-folds.css": "228bda1d01e0abf30729bd3e773dd7413b31517d896497129dcd4d2395e918f2"
+      }
+    },
+    {
+      "slug": "path-challenge",
+      "baseName": "wistoria-path-challenge",
+      "description": "Guide a marker through a peaceful fictional academy path puzzle, count valid steps and reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "maze",
+          "element": "div"
+        },
+        {
+          "id": "steps",
+          "element": "p"
+        },
+        {
+          "id": "up",
+          "element": "button"
+        },
+        {
+          "id": "down",
+          "element": "button"
+        },
+        {
+          "id": "left",
+          "element": "button"
+        },
+        {
+          "id": "right",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "path-challenge/path-challenge.js": "def1489c9a25d085d1892a6fe8976dcee800280d7a77ed71849a8364a4f0d072",
+        "path-challenge/path-challenge.css": "9509ec57e019112ba6c26768449294cc86d5c562dc304ffd18106344b57937e7"
+      }
+    },
+    {
+      "slug": "pattern-complete",
+      "baseName": "wistoria-pattern-complete",
+      "description": "Identify the missing decorative shape in repeating sequences and check the answer.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sequence",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "choices",
+          "element": "div"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pattern-complete/pattern-complete.js": "68c3d455bc05d0604793f9f0700bda0449ea8db7eb42144abe1b3918188bfa95",
+        "pattern-complete/pattern-complete.css": "675e2d72580aeda57edef0654ee4c5388775a94b32b987acea035aafd8677219"
+      }
+    },
+    {
+      "slug": "polygon-folio",
+      "baseName": "wistoria-polygon-folio",
+      "description": "Draw a decorative regular polygon with adjustable number of vertices, rotation and radius.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "polygon",
+          "element": "svg",
+          "viewbox": "0 0 260 260",
+          "aria-label": "Decorative regular polygon"
+        },
+        {
+          "id": "sides",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "16"
+        },
+        {
+          "id": "radius",
+          "element": "input",
+          "type": "range",
+          "value": "95",
+          "min": "40",
+          "max": "110"
+        },
+        {
+          "id": "rotate",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "180"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "polygon-folio/polygon-folio.js": "2a1188ac7e4db7aa830ba1528c0d698f2a403d1b0f430a8cad157312de514f69",
+        "polygon-folio/polygon-folio.css": "deb1cb483208bd38cee6471797a3d9a8c4bfd8bf1f0e2730ef4767f7de9b2f0f"
+      }
+    },
+    {
+      "slug": "prism-notes",
+      "baseName": "wistoria-prism-notes",
+      "description": "Create fictional geometry study notes with a category, keep all entries in local session and download them as text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Decorative prism",
+          "maxlength": "45"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "Geometry"
+            },
+            {
+              "value": "Art"
+            },
+            {
+              "value": "Library"
+            }
+          ]
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "maxlength": "200",
+          "value": "Compare the shapes and colors."
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "prism-notes/prism-notes.js": "82965e097093066daaa097f91b93a701e6df4ee02fce98f8a70fc87624315e17",
+        "prism-notes/prism-notes.css": "04d229df818ca3aa517870d77ba9f282fc5e5ea6ea687618b3596b828fba1340"
+      }
+    },
+    {
+      "slug": "prism-palette",
+      "baseName": "wistoria-prism-palette",
+      "description": "Adjust hue and saturation of a decorative digital prism and view its computed HSL swatch.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "prism",
+          "element": "svg",
+          "viewbox": "0 0 260 220",
+          "aria-label": "Decorative prism"
+        },
+        {
+          "id": "color",
+          "element": "p"
+        },
+        {
+          "id": "hue",
+          "element": "input",
+          "type": "range",
+          "value": "160",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "sat",
+          "element": "input",
+          "type": "range",
+          "value": "55",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "prism-palette/prism-palette.js": "813cb8fea3565287afa3254b524b9fe79465edb7280deec4a02affa921bd8b58",
+        "prism-palette/prism-palette.css": "228bda1d01e0abf30729bd3e773dd7413b31517d896497129dcd4d2395e918f2"
+      }
+    },
+    {
+      "slug": "reference-shelf",
+      "baseName": "wistoria-reference-shelf",
+      "description": "Sort fictional reference books by height or title, reverse the order and view the illustrated shelf.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shelf",
+          "element": "div"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "title"
+            },
+            {
+              "value": "height"
+            }
+          ]
+        },
+        {
+          "id": "reverse",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reference-shelf/reference-shelf.js": "279de88a2fb0421be98b0ff4141fbff335b9b4e282f37a00a9ccbd4d6ab4977b",
+        "reference-shelf/reference-shelf.css": "f4db98203927ddc3c0c0d03cf1def85147aaf89f8ae6e3693a2abd3c71814c0b"
+      }
+    },
+    {
+      "slug": "satchel-check",
+      "baseName": "wistoria-satchel-check",
+      "description": "Pack fictional school items within a ten-point capacity; remove items and show remaining space.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "satchel",
+          "element": "div"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "value": "0",
+          "max": "10"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "3",
+              "label": "Books · 3"
+            },
+            {
+              "value": "2",
+              "label": "Notebook · 2"
+            },
+            {
+              "value": "1",
+              "label": "Pencils · 1"
+            }
+          ],
+          "optionDomainNote": "Script reads selected label before middle dot; preserve label/value pair."
+        },
+        {
+          "id": "pack",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "satchel-check/satchel-check.js": "22de3b5b3ccfa6514803d6eadaf53ad75c4e7895e52cce1dd0ca1ad27d74b2bd",
+        "satchel-check/satchel-check.css": "deb1cb483208bd38cee6471797a3d9a8c4bfd8bf1f0e2730ef4767f7de9b2f0f"
+      }
+    },
+    {
+      "slug": "schedule-conflicts",
+      "baseName": "wistoria-schedule-conflicts",
+      "description": "Compare two fictional class time ranges and calculate their overlap on an actual timeline.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "timeline",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "20",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "ad",
+          "element": "input",
+          "type": "range",
+          "value": "40",
+          "min": "15",
+          "max": "60"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "bd",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "15",
+          "max": "60"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "schedule-conflicts/schedule-conflicts.js": "749b345310810b2e50f108f59535ed36716d25c28990147aa1c8f2d9ad9faefe",
+        "schedule-conflicts/schedule-conflicts.css": "8f6fb8cbbc81aa582a3fac5f0f821e20dddee744106623a373ef639b65b740f2"
+      }
+    },
+    {
+      "slug": "star-pattern",
+      "baseName": "wistoria-star-pattern",
+      "description": "Create a decorative concentric star pattern with adjustable rings and alternating colors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pattern",
+          "element": "svg",
+          "viewbox": "0 0 260 260",
+          "aria-label": "Decorative star pattern"
+        },
+        {
+          "id": "rings",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "5"
+        },
+        {
+          "id": "points",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "4",
+          "max": "12"
+        },
+        {
+          "id": "alternate",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-pattern/star-pattern.js": "9cf54f6c251d0a428b01cf830c69bc91c1a390968a0ce673dc9407084b4f7de8",
+        "star-pattern/star-pattern.css": "bfca76746ec28ce5350b903c21dca41972677e6f850ac242a95412e5eaa8c8a1"
+      }
+    },
+    {
+      "slug": "stationery-stock",
+      "baseName": "wistoria-stationery-stock",
+      "description": "Compare fictional stock counts with target quantities and calculate the total shortage.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stock",
+          "element": "div"
+        },
+        {
+          "id": "missing",
+          "element": "p"
+        },
+        {
+          "id": "supply",
+          "element": "select",
+          "options": [
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Pencils"
+            },
+            {
+              "value": "Folders"
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "7",
+          "min": "0",
+          "max": "50"
+        },
+        {
+          "id": "set",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stationery-stock/stationery-stock.js": "2c779149ed0758c3d86edbcf8166df26c38ed05e2cd894477837607d821a032e",
+        "stationery-stock/stationery-stock.css": "bfca76746ec28ce5350b903c21dca41972677e6f850ac242a95412e5eaa8c8a1"
+      }
+    },
+    {
+      "slug": "study-progress",
+      "baseName": "wistoria-study-progress",
+      "description": "Track fictional practice pages completed across three subjects, calculate an overall weighted percentage and show per-subject meters.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "progress",
+          "element": "div"
+        },
+        {
+          "id": "overall",
+          "element": "p"
+        },
+        {
+          "id": "research",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "0",
+          "max": "10"
+        },
+        {
+          "id": "geometry",
+          "element": "input",
+          "type": "range",
+          "value": "10",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "journal",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "0",
+          "max": "5"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-progress/study-progress.js": "f36f21234a9adbca071b0f5d1d47b61b9ad7b667f2698181bcd6eff2baa8a983",
+        "study-progress/study-progress.css": "228bda1d01e0abf30729bd3e773dd7413b31517d896497129dcd4d2395e918f2"
+      }
+    },
+    {
+      "slug": "symbol-sort",
+      "baseName": "wistoria-symbol-sort",
+      "description": "Place six decorative geometric tokens into a board to match a reference pattern, tally matches and undo each placement.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "target",
+          "element": "div"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "token",
+          "element": "select",
+          "options": [
+            {
+              "value": "◆"
+            },
+            {
+              "value": "○"
+            },
+            {
+              "value": "▲"
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "symbol-sort/symbol-sort.js": "e1d4e188465d39efe2012b7dee333fe5d26df525dfa7284026727653764cc9b0",
+        "symbol-sort/symbol-sort.css": "b0185cf19f260177277f4bb250dc9ae9a29bc598adc6670c51d05d887724aa49"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Friend Note uses neutral fictional names, Satchel Check documents selected label/value pairs. All panels are fictional local notes, study, decorative geometry, and toy path/shape puzzles, not real communication, records, nav, weapon, targeting, finance, health, booking or audio. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
