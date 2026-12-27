@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "component": "glass-mosaic",
+  "baselineCommit": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "source": {
+    "entry": "index.html",
+    "script": "glass-mosaic.js",
+    "style": "glass-mosaic.css",
+    "art": "assets/glass-mosaic.webp",
+    "sha256": {
+      "index.html": "8c0c128faa1bbba455667024f9db1607ff775d826903c4bad75da7a9c525a550",
+      "glass-mosaic.js": "3ccc47ced2ee069168936b22fba497806be56e3527ab62b227c996b10bf6cc3a",
+      "glass-mosaic.css": "12a13fd1c295f6d4eac16835c3e7737d69f8d2b37f11dd5e991aba951923c696",
+      "assets/glass-mosaic.webp": "8ffd36345bc272962e9bfe6d74c66a43aaede0b0ab12a0fa6cf549195a7131e1"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/wistoria-glass-mosaic",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#color",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "color"
+      }
+    },
+    {
+      "selector": "#mirror",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "mirror",
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    {
+      "selector": "#glass",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "glass",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#glass",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "glass",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Sixteen mock panes start cream. Every click snapshots and paints selected pane; mirror reflects vertical counterpart for future clicks only. Same-value paints still add history. Clear snapshots then resets cream; Undo restores including Clear. No physical glass production or engineering."
+}
