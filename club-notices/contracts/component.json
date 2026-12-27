@@ -1,0 +1,65 @@
+{
+  "component": "club-notices",
+  "baseline": "5cb3221ad55258bb7e46d58fada41ca1380addfd",
+  "package": "@brajesh31-dev/wistoria-club-notices",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "query": {
+      "tag": "input",
+      "attributes": {
+        "type": "search"
+      }
+    },
+    "day": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Monday",
+          "label": "Monday"
+        },
+        {
+          "value": "Tuesday",
+          "label": "Tuesday"
+        },
+        {
+          "value": "Friday",
+          "label": "Friday"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "notices": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "query": "input: lowercased title substring",
+    "day": "input: filter exact day"
+  },
+  "runtime": "club-notices.js",
+  "illustration": "assets/club-notices.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
